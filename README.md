@@ -1,13 +1,13 @@
 # Senku Skills Index
 
-> A private portfolio index organizing **1,055 skills** across dedicated category files.
+> A public portfolio index organizing **1,055 skills** across dedicated category files.
 
 ## At a Glance
 
 | Item | Details |
 | --- | --- |
 | Total skills | **1,055** |
-| Repository visibility | Private |
+| Repository visibility | Public |
 | Organization | Separate file per skill category |
 | Content policy | Original index content only; no third-party content copied |
 | Status | Scaffold ready for the locally prepared full list |
@@ -31,4 +31,4 @@ Each category has its own file so individual skill entries can be browsed, maint
 
 ## Portfolio Note
 
-This repository presents the structure and scale of the Senku skills collection while keeping the complete working index private.
+This public repository presents the structure and scale of the Senku skills collection.
